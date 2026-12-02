@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-02T21:17:31+08:00",
+    "generated_at": "2026-12-02T22:50:12+08:00",
     "data_date": "2026-12-01",
     "latest_trade_date": "2026-12-02",
     "is_stale": true,
@@ -21,9 +21,6 @@
     "formula": "净申购 = (当日份额 - 前一交易日份额) × 当日单位净值；总市值 = 当日份额 × 当日单位净值",
     "missing_latest": {
       "shares": [
-        "510300",
-        "510310",
-        "510330",
         "159919"
       ],
       "nav": []
@@ -26369,60 +26366,60 @@
   "previous": null,
   "market": {
     "date": "2026-12-02",
-    "as_of": "2026-12-02T21:17:25+08:00",
+    "as_of": "2026-12-02T22:50:08+08:00",
     "is_stale": false,
-    "total": 2643,
-    "up": 1751,
-    "down": 813,
-    "flat": 79,
-    "limit_up": 47,
-    "limit_down": 1,
-    "turnover": 8366.05,
-    "turnover_sh": 8198.66,
+    "total": 296,
+    "up": 245,
+    "down": 47,
+    "flat": 4,
+    "limit_up": 2,
+    "limit_down": 0,
+    "turnover": 136.98,
+    "turnover_sh": 0.0,
     "turnover_sz": 0.0,
-    "turnover_bj": 167.39,
+    "turnover_bj": 136.98,
     "distribution": [
       {
         "key": "gt10",
         "label": ">10%",
         "side": "up",
-        "count": 35
+        "count": 5
       },
       {
         "key": "7to10",
         "label": "7%~10%",
         "side": "up",
-        "count": 63
+        "count": 6
       },
       {
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 374
+        "count": 44
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 1358
+        "count": 194
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 773
+        "count": 43
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 37
+        "count": 4
       },
       {
         "key": "_7to_10",
         "label": "-7%~-10%",
         "side": "down",
-        "count": 3
+        "count": 0
       },
       {
         "key": "lt_10",
