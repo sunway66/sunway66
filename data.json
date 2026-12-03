@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-03T21:25:42+08:00",
+    "generated_at": "2026-12-03T22:53:09+08:00",
     "data_date": "2026-12-02",
     "latest_trade_date": "2026-12-03",
     "is_stale": true,
@@ -21,9 +21,6 @@
     "formula": "净申购 = (当日份额 - 前一交易日份额) × 当日单位净值；总市值 = 当日份额 × 当日单位净值",
     "missing_latest": {
       "shares": [
-        "510300",
-        "510310",
-        "510330",
         "159919"
       ],
       "nav": []
@@ -26369,18 +26366,18 @@
   "previous": null,
   "market": {
     "date": "2026-12-03",
-    "as_of": "2026-12-03T20:26:13+08:00",
+    "as_of": "2026-12-03T22:53:05+08:00",
     "is_stale": false,
-    "total": 198,
-    "up": 97,
-    "down": 91,
-    "flat": 10,
+    "total": 297,
+    "up": 141,
+    "down": 143,
+    "flat": 13,
     "limit_up": 1,
     "limit_down": 0,
-    "turnover": 89.39,
+    "turnover": 134.19,
     "turnover_sh": 0.0,
     "turnover_sz": 0.0,
-    "turnover_bj": 89.39,
+    "turnover_bj": 134.19,
     "distribution": [
       {
         "key": "gt10",
@@ -26398,25 +26395,25 @@
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 14
+        "count": 20
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 86
+        "count": 127
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 76
+        "count": 123
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 14
+        "count": 18
       },
       {
         "key": "_7to_10",
@@ -26428,12 +26425,11 @@
         "key": "lt_10",
         "label": "<-10%",
         "side": "down",
-        "count": 0
+        "count": 1
       }
     ],
     "source": "东方财富 A 股行情（直连分页抓取，AKShare 兜底）",
-    "limit_note": "涨停/跌停按板块涨跌停幅度与收盘涨跌幅统计，已排除 N/C 开头新股",
-    "stale_reason": "当日全市场行情暂不可用，展示上一次成功获取的数据"
+    "limit_note": "涨停/跌停按板块涨跌停幅度与收盘涨跌幅统计，已排除 N/C 开头新股"
   },
   "csi300": {
     "risk_premium": [
