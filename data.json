@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-15T19:45:23+08:00",
+    "generated_at": "2026-12-15T20:39:36+08:00",
     "data_date": "2026-12-14",
     "latest_trade_date": "2026-12-15",
     "is_stale": true,
@@ -27,9 +27,6 @@
         "159919"
       ],
       "nav": [
-        "510300",
-        "510310",
-        "510330",
         "159919"
       ]
     },
@@ -26374,66 +26371,66 @@
   "previous": null,
   "market": {
     "date": "2026-12-15",
-    "as_of": "2026-12-15T19:45:17+08:00",
+    "as_of": "2026-12-15T20:39:30+08:00",
     "is_stale": false,
-    "total": 489,
-    "up": 196,
-    "down": 273,
-    "flat": 20,
+    "total": 197,
+    "up": 45,
+    "down": 143,
+    "flat": 9,
     "limit_up": 0,
     "limit_down": 0,
-    "turnover": 637.03,
-    "turnover_sh": 545.99,
+    "turnover": 48.47,
+    "turnover_sh": 0.0,
     "turnover_sz": 0.0,
-    "turnover_bj": 91.04,
+    "turnover_bj": 48.47,
     "distribution": [
       {
         "key": "gt10",
         "label": ">10%",
         "side": "up",
-        "count": 3
+        "count": 1
       },
       {
         "key": "7to10",
         "label": "7%~10%",
         "side": "up",
-        "count": 6
+        "count": 2
       },
       {
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 22
+        "count": 6
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 185
+        "count": 45
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 247
+        "count": 130
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 22
+        "count": 12
       },
       {
         "key": "_7to_10",
         "label": "-7%~-10%",
         "side": "down",
-        "count": 3
+        "count": 1
       },
       {
         "key": "lt_10",
         "label": "<-10%",
         "side": "down",
-        "count": 1
+        "count": 0
       }
     ],
     "source": "东方财富 A 股行情（直连分页抓取，AKShare 兜底）",
