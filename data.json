@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-16T18:54:21+08:00",
+    "generated_at": "2026-12-16T19:53:20+08:00",
     "data_date": "2026-12-15",
     "latest_trade_date": "2026-12-16",
     "is_stale": true,
@@ -27,9 +27,6 @@
         "159919"
       ],
       "nav": [
-        "510300",
-        "510310",
-        "510330",
         "159919"
       ]
     },
@@ -26374,54 +26371,54 @@
   "previous": null,
   "market": {
     "date": "2026-12-16",
-    "as_of": "2026-12-16T18:54:15+08:00",
+    "as_of": "2026-12-16T19:53:15+08:00",
     "is_stale": false,
-    "total": 389,
-    "up": 107,
-    "down": 265,
+    "total": 296,
+    "up": 82,
+    "down": 197,
     "flat": 17,
     "limit_up": 0,
     "limit_down": 0,
-    "turnover": 417.17,
-    "turnover_sh": 325.79,
+    "turnover": 72.84,
+    "turnover_sh": 0.0,
     "turnover_sz": 0.0,
-    "turnover_bj": 91.38,
+    "turnover_bj": 72.84,
     "distribution": [
       {
         "key": "gt10",
         "label": ">10%",
         "side": "up",
-        "count": 4
+        "count": 3
       },
       {
         "key": "7to10",
         "label": "7%~10%",
         "side": "up",
-        "count": 2
+        "count": 1
       },
       {
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 12
+        "count": 8
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 106
+        "count": 87
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 258
+        "count": 195
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 6
+        "count": 2
       },
       {
         "key": "_7to_10",
@@ -26433,7 +26430,7 @@
         "key": "lt_10",
         "label": "<-10%",
         "side": "down",
-        "count": 1
+        "count": 0
       }
     ],
     "source": "东方财富 A 股行情（直连分页抓取，AKShare 兜底）",
@@ -27735,7 +27732,7 @@
       5034.73,
       4954.76,
       4880.42,
-      4913.48,
+      4913.49,
       4914.45,
       4948.74,
       4921.34,
@@ -27772,7 +27769,7 @@
       4600.1,
       4617.99,
       4629.16,
-      4651.23,
+      4651.24,
       4634.31,
       4574.15,
       4623.05,
@@ -27853,7 +27850,7 @@
       4250.06,
       4309.04,
       4330.43,
-      4325.56,
+      4325.57,
       4270.62,
       4343.88,
       4394.77,
