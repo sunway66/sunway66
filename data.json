@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-25T01:42:27+08:00",
+    "generated_at": "2026-12-25T03:05:58+08:00",
     "data_date": "2026-12-24",
     "latest_trade_date": "2026-12-25",
     "is_stale": true,
@@ -26374,18 +26374,18 @@
   "previous": null,
   "market": {
     "date": "2026-12-25",
-    "as_of": "2026-12-25T01:42:22+08:00",
+    "as_of": "2026-12-25T03:05:53+08:00",
     "is_stale": false,
-    "total": 297,
-    "up": 186,
-    "down": 96,
-    "flat": 15,
+    "total": 390,
+    "up": 246,
+    "down": 121,
+    "flat": 23,
     "limit_up": 0,
     "limit_down": 1,
-    "turnover": 65.33,
-    "turnover_sh": 0.0,
+    "turnover": 330.08,
+    "turnover_sh": 253.05,
     "turnover_sz": 0.0,
-    "turnover_bj": 65.33,
+    "turnover_bj": 77.03,
     "distribution": [
       {
         "key": "gt10",
@@ -26397,31 +26397,31 @@
         "key": "7to10",
         "label": "7%~10%",
         "side": "up",
-        "count": 4
+        "count": 6
       },
       {
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 25
+        "count": 31
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 169
+        "count": 229
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 90
+        "count": 112
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 5
+        "count": 8
       },
       {
         "key": "_7to_10",
@@ -27728,7 +27728,7 @@
       5034.73,
       4954.76,
       4880.42,
-      4913.48,
+      4913.49,
       4914.45,
       4948.74,
       4921.34,
@@ -27765,7 +27765,7 @@
       4600.1,
       4617.99,
       4629.16,
-      4651.23,
+      4651.24,
       4634.31,
       4574.15,
       4623.05,
@@ -27846,7 +27846,7 @@
       4250.06,
       4309.04,
       4330.43,
-      4325.56,
+      4325.57,
       4270.62,
       4343.88,
       4394.77,
