@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-29T05:29:07+08:00",
+    "generated_at": "2026-12-29T06:51:50+08:00",
     "data_date": "2026-12-28",
     "latest_trade_date": "2026-12-29",
     "is_stale": true,
@@ -26374,18 +26374,18 @@
   "previous": null,
   "market": {
     "date": "2026-12-29",
-    "as_of": "2026-12-29T05:29:02+08:00",
+    "as_of": "2026-12-29T06:51:45+08:00",
     "is_stale": false,
-    "total": 390,
-    "up": 137,
-    "down": 231,
-    "flat": 22,
+    "total": 296,
+    "up": 95,
+    "down": 182,
+    "flat": 19,
     "limit_up": 0,
     "limit_down": 1,
-    "turnover": 316.64,
-    "turnover_sh": 250.32,
+    "turnover": 54.59,
+    "turnover_sh": 0.0,
     "turnover_sz": 0.0,
-    "turnover_bj": 66.32,
+    "turnover_bj": 54.59,
     "distribution": [
       {
         "key": "gt10",
@@ -26397,31 +26397,31 @@
         "key": "7to10",
         "label": "7%~10%",
         "side": "up",
-        "count": 2
+        "count": 1
       },
       {
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 17
+        "count": 11
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 139
+        "count": 101
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 209
+        "count": 168
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 21
+        "count": 13
       },
       {
         "key": "_7to_10",
