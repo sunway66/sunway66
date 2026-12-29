@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2026-12-30T02:48:04+08:00",
+    "generated_at": "2026-12-30T04:17:53+08:00",
     "data_date": "2026-12-29",
     "latest_trade_date": "2026-12-30",
     "is_stale": true,
@@ -26374,7 +26374,7 @@
   "previous": null,
   "market": {
     "date": "2026-12-30",
-    "as_of": "2026-12-30T02:47:59+08:00",
+    "as_of": "2026-12-30T04:17:49+08:00",
     "is_stale": false,
     "total": 296,
     "up": 134,
