@@ -3,7 +3,7 @@
   "demo": false,
   "meta": {
     "title": "沪深300 ETF 复盘",
-    "generated_at": "2027-01-01T02:40:50+08:00",
+    "generated_at": "2027-01-01T04:04:49+08:00",
     "data_date": "2026-12-31",
     "latest_trade_date": "2026-12-31",
     "is_stale": false,
@@ -26378,60 +26378,60 @@
   },
   "market": {
     "date": "2026-12-31",
-    "as_of": "2027-01-01T02:40:44+08:00",
+    "as_of": "2027-01-01T04:04:45+08:00",
     "is_stale": false,
-    "total": 297,
-    "up": 267,
-    "down": 24,
-    "flat": 6,
+    "total": 391,
+    "up": 350,
+    "down": 34,
+    "flat": 7,
     "limit_up": 1,
     "limit_down": 0,
-    "turnover": 81.27,
-    "turnover_sh": 0.0,
+    "turnover": 344.94,
+    "turnover_sh": 252.71,
     "turnover_sz": 0.0,
-    "turnover_bj": 81.27,
+    "turnover_bj": 92.23,
     "distribution": [
       {
         "key": "gt10",
         "label": ">10%",
         "side": "up",
-        "count": 3
+        "count": 4
       },
       {
         "key": "7to10",
         "label": "7%~10%",
         "side": "up",
-        "count": 5
+        "count": 7
       },
       {
         "key": "3to7",
         "label": "3%~7%",
         "side": "up",
-        "count": 50
+        "count": 62
       },
       {
         "key": "0to3",
         "label": "0~3%",
         "side": "up",
-        "count": 215
+        "count": 284
       },
       {
         "key": "0to_3",
         "label": "0~-3%",
         "side": "down",
-        "count": 21
+        "count": 29
       },
       {
         "key": "_3to_7",
         "label": "-3%~-7%",
         "side": "down",
-        "count": 1
+        "count": 2
       },
       {
         "key": "_7to_10",
         "label": "-7%~-10%",
         "side": "down",
-        "count": 0
+        "count": 1
       },
       {
         "key": "lt_10",
@@ -27727,7 +27727,7 @@
       5034.73,
       4954.76,
       4880.42,
-      4913.49,
+      4913.48,
       4914.45,
       4948.74,
       4921.34,
@@ -27764,7 +27764,7 @@
       4600.1,
       4617.99,
       4629.16,
-      4651.24,
+      4651.23,
       4634.31,
       4574.15,
       4623.05,
@@ -27845,7 +27845,7 @@
       4250.06,
       4309.04,
       4330.43,
-      4325.57,
+      4325.56,
       4270.62,
       4343.88,
       4394.77,
